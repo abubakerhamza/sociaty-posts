@@ -24,8 +24,6 @@ button:active,.dlbtn:active{opacity:.75}
 button.armed{background:#7a2020;color:#fff;border-color:#7a2020}
 .caption{display:none;background:#0d0c0a;border:1px solid #2c2a24;border-radius:8px;padding:12px;margin-top:10px;white-space:pre-wrap;font-size:15px;line-height:1.6}
 .caption.open{display:block}
-.research{display:none;background:#0d0c0a;border:1px solid #2c2a24;border-radius:8px;padding:12px;margin-top:10px;font-size:13px;line-height:1.6;color:#b8ab8a;white-space:pre-wrap}
-.research.open{display:block}
 .donebadge{color:#8fce8f;font-size:13px;margin-left:8px}
 h2.sec{color:#e8c85a;font-size:20px;margin:26px 0 4px;letter-spacing:1px}
 footer{text-align:center;color:#8a8069;font-size:14px;margin-top:34px}
@@ -93,11 +91,9 @@ function render(){
       '<button data-a="ct">Copy Title</button>'+
       '<button data-a="cc">Copy Caption'+(cnt?' ('+cnt+')':'')+'</button>'+
       '<button data-a="sc">Show Caption</button>'+
-      '<button data-a="rs">Research</button>'+
       (isDone?'<button data-a="undo">Undo</button>':'<button data-a="done">Complete</button>')+
       '</div>'+
-      '<div class="caption">'+esc(p.caption)+'</div>'+
-      '<div class="research">'+esc(p.research)+'</div>';
+      '<div class="caption">'+esc(p.caption)+'</div>';
     card.querySelectorAll('button').forEach(b=>{
       b.setAttribute('data-label', b.textContent);
       b.addEventListener('click', ()=>{
@@ -105,7 +101,6 @@ function render(){
         if(a==='ct'){ copyText(p.title, b, 'Title Copied'); }
         if(a==='cc'){ state.counts[p.id]=(state.counts[p.id]||0)+1; save(); copyText(p.caption, b, 'Caption Copied'); render(); }
         if(a==='sc'){ const c=card.querySelector('.caption'); c.classList.toggle('open'); b.textContent=c.classList.contains('open')?'Hide Caption':'Show Caption'; }
-        if(a==='rs'){ const r=card.querySelector('.research'); r.classList.toggle('open'); }
         if(a==='done'){
           if(b.classList.contains('armed')){ state.done[p.id]=1; save(); render(); }
           else { b.classList.add('armed'); b.textContent='Confirm Complete'; setTimeout(()=>{ if(document.body.contains(b)){ b.classList.remove('armed'); b.textContent='Complete'; } },2600); }
