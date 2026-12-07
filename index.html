@@ -28,20 +28,29 @@ button.armed{background:#b02a37;color:#fff;border-color:#b02a37}
 h2.sec{color:#d6336c;font-size:20px;margin:26px 0 4px;letter-spacing:1px}
 footer{text-align:center;color:#a5828f;font-size:14px;margin-top:34px}
 #toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#d6336c;color:#fff;padding:10px 20px;border-radius:999px;font-size:15px;display:none;z-index:9}
-.brand{display:flex;align-items:center;justify-content:center;gap:18px;padding-top:16px}
-.brand .babyimg{height:118px;width:118px;object-fit:cover;border-radius:50%;border:3px solid #f0c3d6;box-shadow:0 3px 12px rgba(214,51,108,.18);flex:none}
+.brand{display:flex;align-items:center;justify-content:center;gap:20px;padding:28px 18px 16px;background:radial-gradient(ellipse 92% 125% at 50% 38%,rgba(253,240,245,.95),rgba(253,240,245,0) 72%);border-radius:26px}
+.babywrap{flex:none;width:136px;height:136px;border-radius:50%;padding:4px;background:linear-gradient(135deg,#d6336c 0%,#ff8fab 46%,#eec27a 100%);box-shadow:0 8px 26px rgba(214,51,108,.30),0 0 0 5px #ffffff,0 0 40px rgba(238,194,122,.45);display:flex;align-items:center;justify-content:center}
+.babywrap .babyimg{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2px solid #ffffff;display:block}
 .brandtext{text-align:center}
-.brandname{font-family:'Great Vibes','Segoe Script',cursive;font-size:54px;color:#d6336c;line-height:1.15;letter-spacing:1px;font-weight:400}
-.brandrule{height:2px;width:72%;margin:7px auto 0;background:linear-gradient(90deg,transparent,#d6336c,transparent);border-radius:2px}
+.brandname{font-family:'Great Vibes','Segoe Script',cursive;font-size:56px;line-height:1.15;letter-spacing:1px;font-weight:400;color:#d6336c;background:linear-gradient(100deg,#e75480 0%,#d6336c 45%,#a4133c 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 5px rgba(214,51,108,.22))}
+.brandrule{position:relative;height:14px;width:76%;margin:8px auto 0}
+.brandrule::before{content:'';position:absolute;left:0;right:0;top:50%;height:1px;transform:translateY(-50%);background:linear-gradient(90deg,transparent,#e75480 30%,#eec27a 50%,#e75480 70%,transparent)}
+.brandrule::after{content:'';position:absolute;left:50%;top:50%;width:8px;height:8px;transform:translate(-50%,-50%) rotate(45deg);background:linear-gradient(135deg,#d6336c,#eec27a);box-shadow:0 0 0 3px #ffffff,0 1px 5px rgba(214,51,108,.35);border-radius:1px}
 .premium{text-align:right;font-size:15px;font-family:'Playfair Display',Georgia,serif;font-weight:bold;padding-top:8px;animation:blinkcol 2.6s linear infinite}
 @keyframes blinkcol{0%{color:#d6336c;opacity:1}25%{color:#ff5c8a;opacity:1}50%{color:#e75480;opacity:.45}75%{color:#a4133c;opacity:1}100%{color:#d6336c;opacity:1}}
+#crawlbaby{position:fixed;left:0;bottom:6px;width:76px;height:76px;z-index:50;pointer-events:none;will-change:transform}
+#crawlbaby .crawlring{width:100%;height:100%;border-radius:50%;padding:3px;background:linear-gradient(135deg,#d6336c 0%,#ff8fab 46%,#eec27a 100%);box-shadow:0 4px 14px rgba(214,51,108,.30),0 0 0 3px #ffffff,0 0 18px rgba(238,194,122,.40);display:flex;align-items:center;justify-content:center;animation:crawlbob 1.15s ease-in-out infinite}
+#crawlbaby img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2px solid #ffffff;display:block}
+@keyframes crawlbob{0%{transform:rotate(-3.5deg) translateY(0)}25%{transform:rotate(0deg) translateY(-3px)}50%{transform:rotate(3.5deg) translateY(0)}75%{transform:rotate(0deg) translateY(-3px)}100%{transform:rotate(-3.5deg) translateY(0)}}
+@media (prefers-reduced-motion:reduce){#crawlbaby .crawlring{animation:none}}
 @media (max-width:480px){
 body{padding:10px 8px 32px}
-.brand{gap:11px;padding-top:10px}
-.brand .babyimg{height:82px;width:82px;border-width:2px}
+.brand{gap:12px;padding:20px 8px 10px}
+.babywrap{width:92px;height:92px;padding:3px}
 .brandname{font-size:35px;letter-spacing:.5px}
 .brandrule{margin-top:5px}
 .premium{font-size:13px}
+#crawlbaby{width:64px;height:64px}
 h1{font-size:24px}
 .headline{font-size:16px}
 .card{padding:12px;margin:12px 0}
@@ -52,7 +61,7 @@ button,.dlbtn{padding:12px 14px;font-size:15px;min-height:44px}
 </head>
 <body>
 <div class="wrap">
-<div class="brand"><img class="babyimg" src="baby.png" alt="Cute baby mascot"><div class="brandtext"><div class="brandname">Muhammad Abubaker Hamza</div><div class="brandrule"></div></div></div>
+<div class="brand"><span class="babywrap"><img class="babyimg" src="baby.png" alt="Cute baby mascot"></span><div class="brandtext"><div class="brandname">Muhammad Abubaker Hamza</div><div class="brandrule"></div></div></div>
 <div class="premium">Premium user of this website Mahroop khan</div>
 <div style="text-align:right;font-size:13px;color:#8a5a6b;padding-top:4px">These posts are only uploaded on the Success People in the World and Echoes Of Europe Facebook pages</div>
 <header>
@@ -63,6 +72,7 @@ button,.dlbtn{padding:12px 14px;font-size:15px;min-height:44px}
 <div id="donewrap" style="display:none"><h2 class="sec">Completed</h2><div id="donelist"></div></div>
 <footer>Powered by Muhammad Abubaker Hamza</footer>
 </div>
+<div id="crawlbaby" aria-hidden="true"><span class="crawlring"><img src="baby.png" alt=""></span></div>
 <div id="toast"></div>
 <script>
 const POSTS = [{"id": "S-52", "uploaded": "7 Dec 2026, 9:50 pm PKT", "headline": "YOUNG WARREN BUFFETT WAS A STYLE ICON IN 1948", "caption": "Long before he was the Oracle of Omaha, 18-year-old Warren Buffett was playing dress-up as a tycoon. In November 1948 he appeared on the cover of Penn Pics, the University of Pennsylvania student magazine, in a raccoon fur coat, top hat and cigar — and he and a friend cruised around campus in a 1928 Rolls-Royce Phantom, with his friend playing chauffeur.\nHere is the punchline: the coat cost just $25, and the Rolls-Royce was a $350 find from a junkyard. It was all for show — but the teenager in the fur coat went on to build a fortune of about $160 billion.\nWould you have guessed the boy in the fur coat would become the world's greatest investor?", "title": "Young Buffett Dressed Like A Tycoon #WarrenBuffett #StyleIcon #1948", "research": "Source Sociaty post: Facebook, 7 Dec 2026, 4:00 AM, 781 reactions, 80 comments, 124 shares - the strongest unbuilt post of the window. Verified TRUE: November 1948 Penn Pics cover, 18-year-old Buffett in raccoon fur coat, top hat, cigar; coat cost $25, 1928 Rolls-Royce Phantom I bought from a junkyard for $350 with friend Don Danly as chauffeur (The Snowball; vintagenewsdaily.com; Binance Square). Photo: the 1948 Rolls-Royce shot (vintagenewsdaily.com). No inset - the photo is the story.", "file": "post-01.png"}, {"id": "S-53", "uploaded": "7 Dec 2026, 9:50 pm PKT", "headline": "THIS CHRISTMAS, SIX BELOVED HOME ALONE STARS ARE GONE", "caption": "Home Alone is a Christmas tradition for millions of families, but this year it will feel a little different. Catherine O'Hara, who played Kevin's mom Kate, passed away in January at 71. Later in the year, Brenda Fricker, the kind pigeon lady from Home Alone 2, and Tim Curry, the unforgettable hotel concierge, also passed away.\nThey join other beloved cast members who are no longer with us, including John Heard as Kevin's dad, John Candy as the polka king Gus, and Roberts Blossom as Old Man Marley. Each of them helped turn these movies into something families watch together every single year.\nWhich Home Alone star will you miss most this Christmas?", "title": "Home Alone Stars We Lost #HomeAlone #Christmas #RIP", "research": "Source Sociaty post: Facebook, 7 Dec 2026, 4:26 PM, 192 reactions, 9 comments, 16 shares. Verified TRUE: Catherine O'Hara died 30 Jan 2026, 71 (PEOPLE); Brenda Fricker died July 2026, 81, Dublin (Page Six; doyouremember; La Nacion); Tim Curry died 25 Aug 2026, 80, Toluca Lake (PEOPLE); John Heard 2017, John Candy 1994, Roberts Blossom 2011. Photo: Pigeon Lady and Kevin in snowy Central Park, Home Alone 2 still (Soap Central screengrab). No inset - both faces fill the frame.", "file": "post-02.png"}, {"id": "S-54", "uploaded": "7 Dec 2026, 9:50 pm PKT", "headline": "ONE MAN RISKED EVERYTHING TO SAVE 1,300 CATS FROM THE MEAT TRADE", "caption": "A Chinese animal rights activist known online as Good Ship Bro and his team have saved around 1,300 cats from the illegal meat trade. After months of investigating the traffickers, they rescued about 500 cats in one operation in October, then around 800 more in November — many of the cats were believed to have been stolen from their owners.\nThe team pays for everything out of their own pockets, and they have faced threats and attacks for their work. The rescued cats were taken to a temporary shelter, where they are getting food, medical care and a second chance at life.\nWould you risk your own safety to save 1,300 cats?", "title": "One Man Saved 1300 Cats #Cats #AnimalRescue #Hero", "research": "Source Sociaty post: Facebook, 7 Dec 2026, 12:00 PM, 63 reactions, 4 comments, 6 shares. Verified TRUE: Good Ship Bro, Beijing activist, about 500 cats rescued 18 October after 2-3 months of investigation, about 800 more in November, around 1,300 total (Bored Panda interview via Dexerto; Meridian News; TVOvermind); team self-funds, faced threats and attacks. Caption does NOT repeat Sociaty's unverified 'two-day mission across 10 cities' / 'shelter in Chuzhou' details. Photo: group of cats in a shelter room (Pexels 20049565); circular inset top-right: cat reaching a paw through rusty bars (Pexels 19355057).", "file": "post-03.png"}, {"id": "S-55", "uploaded": "7 Dec 2026, 9:50 pm PKT", "headline": "8 TECH GIANTS ISSUE URGENT WARNING OVER ENCRYPTION AND AI", "caption": "When Apple, Google, Microsoft and OpenAI agree on something, it is usually serious. On 2 December, eight of the biggest names in tech — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — backed US government guidance urging everyone to move to new post-quantum encryption standards as soon as possible.\nThe warning followed a US National Security Agency advisory: recent AI research found theoretical weaknesses in the maths behind some encryption, and criminals may already be collecting encrypted data to unlock later. Officials stress there is no immediate, widespread threat — but the upgrade cannot wait.\nDo you trust that your messages and bank details are safe?", "title": "Tech Giants Warn Over Encryption #CyberSecurity #AI #Encryption", "research": "Source Sociaty post: Facebook, 7 Dec 2026, 6:00 AM, 52 reactions, 3 comments, 12 shares. Verified TRUE: 2 Dec 2026 joint statement by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backing US guidance to move to NIST post-quantum standards 'as soon as possible' (Al Jazeera; TheStreet); NSA 2 Dec advisory; Anthropic 30 Nov research found a theoretical quantum attack on ML-KEM/ML-DSA maths; officials stress NO immediate widespread threat (Al Jazeera; NSA/CISA/ONCD). Caption keeps the caveat. Photo: laptop with green matrix code, red keyboard (Pexels 41223938). No inset.", "file": "post-04.png"}, {"id": "S-56", "uploaded": "7 Dec 2026, 9:50 pm PKT", "headline": "ONE JOKE ABOUT MICHELANGELO'S DAVID JUST COST NETFLIX 420,000 EUROS", "caption": "A joke about Michelangelo's David has cost Netflix 420,000 euros. A Florence appeals court ruled on 8 October that a 25-second scene in the 2019 film 6 Underground — where Ryan Reynolds's character jokes about the size of the statue's genitals — used the masterpiece's image without permission and harmed its dignity.\nThe bill is 320,000 euros for the unauthorised commercial use of David's image and 100,000 euros for the damage to the work, reduced on appeal from about 1 million euros. The court also ordered the scene removed from Netflix in Italy, with a 30,000-euro daily penalty if it stays up. Netflix says it disagrees and will appeal again.\nIs a 25-second joke worth 420,000 euros?", "title": "Netflix Fined 420000 Euros Over David Joke #Netflix #Michelangelo #Italy", "research": "Source Sociaty post: Facebook, 6 Dec 2026, 8:00 PM, 47 reactions, 4 comments, 2 shares (second Sociaty post same topic, 6 Dec 5:05 PM, 44/20/5 - one post built, one topic). Verified TRUE: Florence Court of Appeal, 8 Oct 2026, 420,000 euros (320,000 unauthorised use + 100,000 moral damages), reduced from 1.02 million euros; 25-second scene in 6 Underground (2019); removal ordered in Italy, 30,000 euros/day penalty; Netflix to appeal (AP; Economic Times; The Blast). Photo: front view of Michelangelo's David, Accademia (Wikimedia Commons, 'Michelangelo's David 2015.jpg'). No inset. A back view of David was downloaded but NOT used - bare buttocks as the main photo would be crude for the page.", "file": "post-05.png"}];
@@ -135,6 +145,26 @@ function render(){
   document.getElementById('progress').textContent = doneCount+' of '+total+' posted';
 }
 render();
+</script>
+<script>
+(function(){
+  var el=document.getElementById('crawlbaby');
+  if(!el) return;
+  var ticking=false;
+  function place(){
+    ticking=false;
+    var doc=document.documentElement;
+    var max=doc.scrollHeight-window.innerHeight;
+    var p=max>0?(window.scrollY/max):0;
+    if(p<0)p=0; if(p>1)p=1;
+    var x=p*(window.innerWidth-el.offsetWidth);
+    el.style.transform='translate3d('+x+'px,0,0)';
+  }
+  function onScroll(){ if(!ticking){ ticking=true; requestAnimationFrame(place); } }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  place();
+})();
 </script>
 </body>
 </html>
