@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sociaty Posts</title>
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#ffffff;color:#2b2326;font-family:Georgia,'Times New Roman',serif;padding:16px 12px 40px}
@@ -28,15 +28,19 @@ button.armed{background:#b02a37;color:#fff;border-color:#b02a37}
 h2.sec{color:#d6336c;font-size:20px;margin:26px 0 4px;letter-spacing:1px}
 footer{text-align:center;color:#a5828f;font-size:14px;margin-top:34px}
 #toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#d6336c;color:#fff;padding:10px 20px;border-radius:999px;font-size:15px;display:none;z-index:9}
-.dancename{font-family:'Dancing Script','Segoe Script',cursive;font-size:36px;text-align:center;color:#d6336c;padding-top:12px;line-height:1.2}
-.dancename span{display:inline-block;animation:dance 1.8s ease-in-out infinite}
-@keyframes dance{0%,100%{transform:translateY(0) rotate(0deg)}25%{transform:translateY(-8px) rotate(-5deg)}75%{transform:translateY(3px) rotate(5deg)}}
+.brand{display:flex;align-items:center;justify-content:center;gap:18px;padding-top:16px}
+.brand .babyimg{height:118px;width:118px;object-fit:cover;border-radius:50%;border:3px solid #f0c3d6;box-shadow:0 3px 12px rgba(214,51,108,.18);flex:none}
+.brandtext{text-align:center}
+.brandname{font-family:'Great Vibes','Segoe Script',cursive;font-size:54px;color:#d6336c;line-height:1.15;letter-spacing:1px;font-weight:400}
+.brandrule{height:2px;width:72%;margin:7px auto 0;background:linear-gradient(90deg,transparent,#d6336c,transparent);border-radius:2px}
 .premium{text-align:right;font-size:15px;font-family:'Playfair Display',Georgia,serif;font-weight:bold;padding-top:8px;animation:blinkcol 2.6s linear infinite}
 @keyframes blinkcol{0%{color:#d6336c;opacity:1}25%{color:#ff5c8a;opacity:1}50%{color:#e75480;opacity:.45}75%{color:#a4133c;opacity:1}100%{color:#d6336c;opacity:1}}
-.dancename .word{display:inline-block;white-space:nowrap}
 @media (max-width:480px){
 body{padding:10px 8px 32px}
-.dancename{font-size:27px;padding-top:8px}
+.brand{gap:11px;padding-top:10px}
+.brand .babyimg{height:82px;width:82px;border-width:2px}
+.brandname{font-size:35px;letter-spacing:.5px}
+.brandrule{margin-top:5px}
 .premium{font-size:13px}
 h1{font-size:24px}
 .headline{font-size:16px}
@@ -48,7 +52,7 @@ button,.dlbtn{padding:12px 14px;font-size:15px;min-height:44px}
 </head>
 <body>
 <div class="wrap">
-<div class="dancename"><span class="word"><span style="animation-delay:0s">M</span><span style="animation-delay:.08s">u</span><span style="animation-delay:.16s">h</span><span style="animation-delay:.24s">a</span><span style="animation-delay:.32s">m</span><span style="animation-delay:.4s">m</span><span style="animation-delay:.48s">a</span><span style="animation-delay:.56s">d</span></span> <span class="word"><span style="animation-delay:.64s">A</span><span style="animation-delay:.72s">b</span><span style="animation-delay:.8s">u</span><span style="animation-delay:.88s">b</span><span style="animation-delay:.96s">a</span><span style="animation-delay:1.04s">k</span><span style="animation-delay:1.12s">e</span><span style="animation-delay:1.2s">r</span></span> <span class="word"><span style="animation-delay:1.28s">H</span><span style="animation-delay:1.36s">a</span><span style="animation-delay:1.44s">m</span><span style="animation-delay:1.52s">z</span><span style="animation-delay:1.6s">a</span></span></div>
+<div class="brand"><img class="babyimg" src="baby.png" alt="Cute baby mascot"><div class="brandtext"><div class="brandname">Muhammad Abubaker Hamza</div><div class="brandrule"></div></div></div>
 <div class="premium">Premium user of this website Mahroop khan</div>
 <div style="text-align:right;font-size:13px;color:#8a5a6b;padding-top:4px">These posts are only uploaded on the Success People in the World and Echoes Of Europe Facebook pages</div>
 <header>
