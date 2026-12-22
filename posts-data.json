@@ -1,187 +1,172 @@
 [
  {
-  "id": "S-154",
-  "uploaded": "21 Dec 2026, 7:51 am PKT",
-  "headline": "STUDY: CATS AND OWNERS SHARE LINKED OXYTOCIN, THE BONDING HORMONE",
-  "caption": "Japanese researchers followed 19 owners and 29 cats for a month and found their levels of oxytocin, the bonding hormone, were linked.\nCats with higher oxytocin also lived with owners who had lower stress hormone levels and fewer negative moods, though the small study shows a link, not proof of cause.\nDo you feel calmer and happier when your cat stays close to you?",
-  "title": "Cats And Owners Share A Bonding Hormone Link #Cats #Oxytocin #Science",
+  "id": "S-159",
+  "uploaded": "22 Dec 2026, 7:48 am PKT",
+  "headline": "COWS GET STRESSED WHEN THEY ARE AWAY FROM THEIR BEST FRIEND",
+  "caption": "Research at the University of Northampton found that more than half of cows choose one favourite herdmate to graze and rest beside.\nWhen separated for 30 minutes, cows stayed calmer with that partner, with lower heart rates than beside a cow they did not prefer.\nDo you think animals form friendships the way people do?",
+  "title": "Cows Have Best Friends #Cows #AnimalFacts #Friendship",
   "research": {
-   "verdict": "VERIFIED with correction: Real study - Takagi et al., iScience 2026 (Kyoto/Azabu Universities, Japan). Over one month they measured urinary oxytocin and cortisol (3 samples each, averaged) in 19 owners and 29 pet cats, plus Bluetooth proximity and owner mood; hormonal analysis covered 17 owners and 24 cats after urine could not be collected from 5 cats. Owner and cat oxytocin were positively correlated; higher cat oxytocin was linked to lower owner cortisol and less negative mood; cat-owner cortisol showed little association. Evidence is preliminary: small sample, cross-sectional correlation only (not synchrony over time, not causation), shared household environment may partly explain it. Headline corrected to name oxytocin and say 'linked', not a proven causal bond.",
+   "verdict": "Verified with honest framing. Krista McLennan's University of Northampton PhD research (thesis 2013, findings reported 2011) on dairy cattle found cows form preferential bonds: more than half spent most time near one specific herdmate. In a 30-minute separation test with 11 cows in 6 preferred pairs, cows kept with their preferred partner had lower heart rates and less agitation than with a non-preferred herdmate. Two-week separation brought behavioural, physiological and milk-production changes. Caveat: small dairy-herd study, 'best friend' is the popular term for a preferred partner, not proof of human-like friendship.",
    "sources": [
     {
-     "claim": "Takagi et al. 2026, iScience 29, 117934 (20 Nov 2026; online 13 Oct 2026): oxytocin and cortisol measured in 19 owners and 29 pet cats over one month; owner and cat urinary oxytocin positively associated, cortisol little associated; higher cat oxytocin linked to lower owner cortisol and less negative mood; correlations may partly reflect shared household environments.",
-     "date": "2026-11-20",
-     "url": "https://www.cell.com/iscience/pdf/S2589-0042(26)03317-1.pdf"
+     "claim": "McLennan (2013) University of Northampton PhD: more than half of cows spent most time near one specific herdmate; 11 cows in 6 preferred pairs separated 30 minutes had lower heart rates and less agitation with preferred partner than non-preferred; two-week separation caused behaviour/production changes",
+     "date": "2013",
+     "url": "https://cattleos.com/blog/cattle-social-bonds-weaning-handling"
     },
     {
-     "claim": "Kyoto University summary: one-month study of 29 cats and 19 owners, urine hormone analysis, Bluetooth proximity, mood questionnaires; positive oxytocin correlation; findings are associations, causation unclear.",
-     "date": "2026-10-16",
-     "url": "https://www.kyoto-u.ac.jp/en/research-news/2026-10-16-0"
+     "claim": "Herd of 400 Holstein-Friesian cattle observed; spending 25 percent or more time together indicated a preferred partner; strongest bonds at 7-11 months; separation from preferred partner raised stress response",
+     "date": "2019-10-11",
+     "url": "https://interestingengineering.com/culture/cows-need-a-best-friend-too"
     },
     {
-     "claim": "Sci.News report: owners with higher oxytocin tended to live with cats with higher oxytocin; cats with higher oxytocin tended to live with owners reporting less anger, confusion, depression and anxiety; preliminary evidence.",
-     "date": "2026-10-13",
-     "url": "https://www.sci.news/biology/cat-owner-hormones-15138.html"
+     "claim": "2011 Northampton study: cows in pens 30 minutes with preferred partner had lower heart rates and cortisol than with unfamiliar cow; over 50 percent grazed/rested mostly with one specific friend",
+     "date": "2011",
+     "url": "https://vegnews.com/do-cows-have-best-friends"
     }
    ],
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Animal_love_is_the_true_love.jpg",
-    "credit": "Helenahajna206, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Animal_love_is_the_true_love.jpg)",
-    "description": "Smiling woman with a grey cat pressing its head affectionately against hers; both faces clear in upper half, warm portrait, no watermark or text. Visually verified. Fresh photo, not Sociaty's.",
-    "dimensions": "2320x3088"
+    "credit": "Velivery animal welfare story page (https://www.velivery.com/en/animal-welfare-en)",
+    "description": "Two light brown cows in a sunny pasture, one resting its head affectionately against the other's face, both faces clearly visible, 1536x1536, no watermark or text. Viewed and confirmed.",
+    "url": "https://wp2.velivery.com/wp-content/uploads/2023/01/462155632-velivery_storytelling_rinderliebe_header_mobil.jpg"
    }
   },
   "file": "post-01.png",
-  "md5": "4bae96319d603ce411a966cb69af2196",
-  "bytes": 1209349
+  "md5": "614f8194e41c4984401c50bb6b729ad3",
+  "bytes": 1462659
  },
  {
-  "id": "S-155",
-  "uploaded": "21 Dec 2026, 7:51 am PKT",
-  "headline": "WARREN BUFFETT LEFT AT LEAST $100,000 TO EVERY HQ EMPLOYEE WITH 6 MONTHS OF SERVICE",
-  "caption": "Warren Buffett died on December 1, 2026, at 96, and his will was filed in court on December 11.\nIt left at least $100,000 to each of the roughly two dozen Berkshire Hathaway headquarters employees in Omaha with at least six months of service.\nHis assistant Debbie Bosanek received $3 million, while most of his Berkshire shares will go to charity.\nShould more billionaires remember their everyday staff in their wills like this?",
-  "title": "Buffett Left Staff at Least $100,000 Each #WarrenBuffett #BerkshireHathaway #Generosity",
+  "id": "S-160",
+  "uploaded": "22 Dec 2026, 7:48 am PKT",
+  "headline": "MILLIE BOBBY BROWN TURNED HER GEORGIA FARM INTO A RESCUE HAVEN FOR 250+ DOGS",
+  "caption": "Millie Bobby Brown runs Joey's Friends from her Georgia farm, taking in neglected dogs and dogs at risk in crowded shelters.\nBy March 2025, she said more than 250 dogs had already found homes through the rescue.\nWould you turn your home into a rescue haven if you had the space?",
+  "title": "Millie Bobby Brown Georgia Dog Rescue #MillieBobbyBrown #DogRescue #StrangerThings",
   "research": {
-   "verdict": "VERIFIED with correction: Warren Buffett died 1 Dec 2026 at 96. His will, last updated July 2024 and filed in Douglas County court, Nebraska on 11 Dec 2026, left at least $100,000 to each of the roughly two dozen Berkshire Hathaway headquarters employees in Omaha who had been with the company at least six months. It was not only his 'most loyal' employees, and $100,000 is a minimum: assistant Debbie Bosanek received $3 million and longtime CFO Marc Hamburg $2 million. AP reporting was published 14 Dec 2026 via CNN and other outlets.",
+   "verdict": "Verified true, with honest framing. Millie Bobby Brown moved to a rural Georgia farm in 2022 and runs the dog rescue organisation Joey's Friends from the property. She said on the SmartLess podcast in March 2025 that she had already helped more than 250 dogs find homes. In March 2025 she told BBC Radio 1 she was caring for 62 animals including 23 foster dogs, 10 personal dogs, 25 farm animals and 4 cats. It is a working rescue and foster operation, not only a personal pet haven.",
    "sources": [
     {
-     "claim": "Buffett died 1 Dec 2026 at 96, Berkshire Hathaway announced",
-     "date": "2026-12-01",
-     "url": "https://www.desmoinesregister.com/story/money/business/2026/12/01/warren-buffett-death-berkshire-hathaway-age-96/93040429007/"
+     "claim": "Since moving to a farm in rural Georgia in 2022, she launched animal rescue Joey's Friends, caring for dogs needing permanent homes; February 2025 Vanity Fair veterinary studies",
+     "date": "2026-11-04 (People, reporting 2022-2025 events)",
+     "url": "https://people.com/millie-bobby-brown-helps-hundreds-of-dogs-find-homes-at-animal-rescue-on-georgia-farm-12207442"
     },
     {
-     "claim": "All roughly two dozen Omaha HQ employees receive at least $100,000 if with company at least six months; Bosanek $3m, Hamburg $2m; will last updated July 2024; Buffett died Dec 1 at 96",
-     "date": "2026-12-14",
-     "url": "https://www.cnn.com/2026/12/14/business/warren-buffett-will-charity-employees?cid=external-feeds_iluminar_meta"
+     "claim": "Joey's Friends started after 2022 Georgia farm move; more than 250 dogs helped find homes, stated March 2025 SmartLess; March 2025 BBC Radio 1 count 62 animals including 23 foster dogs",
+     "date": "2026-11-03 (Times of India, reporting March 2025 statements)",
+     "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-2022-millie-bobby-brown-turned-her-georgia-farm-into-an-animal-rescue-centre-stranger-things-star-has-helped-over-250-dogs-find-homes/articleshow/135486104.cms"
     },
     {
-     "claim": "Everyone who worked at Berkshire headquarters at least six months receives at least $100,000, several far more; will filed at Douglas County court",
-     "date": "2026-12-16",
-     "url": "https://www.thetimes.com/business/companies-markets/article/buffett-leaves-100m-to-his-wife-and-100000-to-every-employee-28kbsx0m3"
-    },
-    {
-     "claim": "Will filed in court on Dec 11 details distribution; roughly two dozen HQ employees at least $100,000 with six months service",
-     "date": "2026-12-15",
-     "url": "https://www.straitstimes.com/business/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq"
+     "claim": "Rescue focuses on abandoned, abused or neglected dogs and dogs at risk of euthanasia in overcrowded shelters",
+     "date": "2026-11-04",
+     "url": "https://www.zoomtventertainment.com/hollywood/millie-bobby-brown-animal-rescue-georgia-farm-article-156459545"
     }
    ],
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Warren_Buffett_KU_Visit.jpg",
-    "credit": "Mark Hirschey, CC BY-SA 2.0, via Wikimedia Commons",
-    "description": "Warren Buffett speaking to University of Kansas School of Business students, 6 May 2005; clear face in upper half, portrait orientation, no watermark or text. Visually verified.",
-    "dimensions": "1395x1700"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Millie_Bobby_Brown_-_MBB_-_Portrait_1_-_SFM5_-_July_10%2C_2022_at_Stranger_Fan_Meet_5_People_Convention_%28cropped%29.jpg",
+    "credit": "Laviru Koruwakankanamge, Wikimedia Commons, Millie Bobby Brown at Stranger Fan Meet 5, 10 July 2022",
+    "description": "Fresh portrait, face clearly visible in upper centre, blonde hair, holding microphone, no watermark, 2661x3690. Identity matches named Commons portrait."
    }
   },
   "file": "post-02.png",
-  "md5": "218e00de6274f550764713618e6be151",
-  "bytes": 990303
+  "md5": "08cae5dd59de73a5906079e21952745c",
+  "bytes": 1950785
  },
  {
-  "id": "S-156",
-  "uploaded": "21 Dec 2026, 7:51 am PKT",
-  "headline": "2027 WILL HAVE 53 FRIDAYS, MORE THAN ANY OTHER DAY",
-  "caption": "2027 will have 53 Fridays, more than any other day of the week.\nThat is because the year starts on a Friday and, with 365 days, also ends on a Friday, while every other weekday appears 52 times.\nIt happens in every normal year for whichever day the year starts on, and in 2027 that lucky day is Friday.\nWhat would you do with one extra Friday in your year?",
-  "title": "2027 Has 53 Fridays #CalendarFacts #Friday #2027",
+  "id": "S-161",
+  "uploaded": "22 Dec 2026, 7:48 am PKT",
+  "headline": "VFX ARTISTS SHORTENED A MOVIE GUARD DOG'S WAGGING TAIL BECAUSE IT LOOKED TOO CUTE",
+  "caption": "The guard dog in David Fincher's The Killer was meant to look vicious, but its long tail kept wagging and made it look too cute.\nProducer Peter Mavromates said Ollin VFX digitally shortened the tail from about 14 inches to 2 inches across 37 shots.\nWould a wagging tail ruin a scary movie scene for you, or would it make you love the dog even more?",
+  "title": "The Movie Dog Too Happy To Look Scary #MovieFacts #Dogs #VFX",
   "research": {
-   "verdict": "TRUE, with honest context. Verified by shell (python calendar + date): 1 Jan 2027 is a Friday, 31 Dec 2027 is a Friday, 2027 is NOT a leap year (365 days). Weekday counts in 2027: Friday 53, Saturday 52, Sunday 52, Monday 52, Tuesday 52, Wednesday 52, Thursday 52. So Friday is the most frequent weekday in 2027, by exactly one. This is not rare magic: every non-leap year (365 = 52 weeks + 1 day) has 53 of its starting weekday and 52 of every other day, and every leap year has 53 of two weekdays. In 2027 that extra day happens to be Friday, so the year both starts and ends on a Friday.",
+   "verdict": "Partly verified and framed honestly: the broad claim that movie dogs and wolves routinely get CGI replacement tails because they are excited is anecdotal, with no solid source found for wolves or for it being routine. A concrete documented case exists in David Fincher's The Killer (2023), where the guard dog's wagging tail was digitally shortened because it made the vicious dog look too cute. Headline and caption are framed around that verified case, not the general claim.",
    "sources": [
     {
-     "claim": "2027 starts Friday 1 January, ends Friday 31 December, 365 days, not a leap year, 53 Fridays and 52 of every other weekday; a 365-day year gives 53 of its starting weekday",
-     "date": "2026-12-11",
-     "url": "https://www.timeanddaterightnow.com/news/calendar/2027-calendar-facts"
+     "claim": "In The Killer, producer Peter Mavromates said the guard dog gave a vicious performance but its 12 to 14 inch tail wagged and made it look too cute, so director David Fincher asked for the tail to be brought down to two inches; Ollin VFX in Mexico doctored the tail across 37 shots, hiding about 10 inches of it.",
+     "date": "2024-02-20",
+     "url": "https://vfxvoice.com/not-a-long-tail-not-by-a-long-shot-for-the-killer/"
     },
     {
-     "claim": "Shell verification on 2026-12-21: python calendar/datetime and GNU date confirmed 2027-01-01 Friday, 2027-12-31 Friday, isleap(2027)=False, counts Friday 53 and all other weekdays 52; checked 2023-2034 showing every non-leap year has 53 of its starting weekday and leap years have 53 of two weekdays",
-     "date": "2026-12-21",
-     "url": "local shell: python3 calendar module and date -d 2027-01-01 / 2027-12-31"
+     "claim": "Secondary summary confirms the same example: in David Fincher's The Killer, the pitbull's wagging tail was removed in post because it broke the menace of the scene, as a hybrid real-dog plus VFX approach.",
+     "date": "2025",
+     "url": "https://www.orbitae.ch/post/to-cg-dog-or-not-to-cg-dog"
     }
    ],
    "photo": {
-    "url": "https://images.pexels.com/photos/6172482/pexels-photo-6172482.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "credit": "Pexels photo 6172482",
-    "description": "Close-up of hands writing on a large paper desk calendar with a blue pen, pointing at a Friday square, office desk with keyboard and monitor behind. No watermark, no readable brand text. Visually verified.",
-    "dimensions": "1600x1067"
+    "credit": "Ally bwoww17, Wikimedia Commons, CC BY-SA 4.0",
+    "description": "Portrait 1536x2048 photo of a happy black and white American Pit Bull Terrier lying in green grass by a stream, tongue out and smiling at the camera. No watermark or text. Face is lower left, so focal point is set left of centre.",
+    "url": "https://commons.wikimedia.org/wiki/File:American_Pit_Bull_Terrier_.jpg"
    }
   },
   "file": "post-03.png",
-  "md5": "ab4b748849fef9bf837d26a930c8d8f6",
-  "bytes": 807804
+  "md5": "707ffc04bb834d3b45b80922db448e5d",
+  "bytes": 2361424
  },
  {
-  "id": "S-157",
-  "uploaded": "21 Dec 2026, 7:51 am PKT",
-  "headline": "LIKE PEOPLE, HOUSE SPARROWS LOSE FRIENDS AS THEY GET OLDER, STUDY FINDS",
-  "caption": "Like people, house sparrows end up with fewer friends as they grow older.\nResearchers followed 615 sparrows on Lundy Island for six years and found older birds had smaller social circles and sat further from the centre of the flock, partly as same-age companions died off.\nDo you think our own friend circles shrink for the same reason, or do we simply choose quality over quantity?",
-  "title": "Sparrows Lose Friends With Age #HouseSparrow #AnimalScience #Friendship",
+  "id": "S-162",
+  "uploaded": "22 Dec 2026, 7:48 am PKT",
+  "headline": "STUDY: SECOND-BORN BOYS ARE 40% MORE LIKELY TO END UP IN PRISON THAN THEIR OLDER BROTHERS",
+  "caption": "Researchers who tracked brothers in Denmark and Florida found second-born boys were 20% to 40% more likely than their older brothers to face school discipline and enter the criminal justice system.\nIn Denmark, they were about 40% more likely to have been in prison by age 21, and the team pointed to first-borns getting more parental time in early childhood.\nDo you think birth order really shapes a child, or is it all about how parents raise them?",
+  "title": "Second-Born Boys And The 40% Prison Gap #BirthOrder #Brothers #StudyFacts",
   "research": {
-   "verdict": "VERIFIED with correction: the study was on house sparrows (Passer domesticus), not birds in general and not cockatoos. Schroeder, Dunning et al. (Imperial College London led), Philosophical Transactions of the Royal Society B, 2024. Six years of social-network data (2013-2017) on the closed Lundy Island population: 1,644 observations of 615 sparrows (311 females, 304 males, ages 0-7). As individual sparrows aged, their degree (number of associates) and betweenness (how central they were in the network) both decreased, partly because same-age peers died off and older birds formed fewer new connections.",
+   "verdict": "OVERSTATED - corrected. No traceable study says all younger siblings have a 50% higher chance of going to jail. The real study is Breining, Doyle, Figlio, Karbownik and Roth, Birth Order and Delinquency: Evidence from Denmark and Florida, NBER Working Paper 23038 (Jan 2017), published Journal of Labor Economics 2020, 38(1), 95-142. Using large administrative datasets from Denmark and Florida (Danish birth registry cohorts and Florida birth records 1992-2002 linked to school and criminal records; tens/hundreds of thousands of brothers), it found SECOND-BORN BOYS only were 20%-40% more likely than their firstborn male siblings to be disciplined in school and enter the criminal justice system. In Denmark, incarceration by age 21 was about 40% higher for second-born boys. The same trend was not found for second-born girls. So 50% and all younger siblings and jail as a blanket claim are not supported; headline corrected to second-born boys and 40% prison figure.",
    "sources": [
     {
-     "claim": "Schroeder et al. 2024, Philosophical Transactions of the Royal Society B: using 6 years of sociality data on Lundy house sparrows, degree and betweenness decreased as birds aged; 1,644 observations of 311 females and 304 males, ages 0-7",
-     "date": "2024-10-28",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11513642/"
+     "claim": "Breining et al. (NBER WP 23038, Jan 2017): in families with two or more children, second-born boys are 20 to 40 percent more likely to be disciplined in school and enter the criminal justice system compared to first-born boys; Denmark incarceration by age 21 about 40 percent higher.",
+     "date": "2017-01",
+     "url": "https://dev.nber.org/system/files/working_papers/w23038/w23038.pdf"
     },
     {
-     "claim": "Imperial College London: older sparrows on Lundy Island tend to have fewer friends, as with humans; number of friendships and centrality declined with age; no evolutionary incentive to make new friends in old age",
-     "date": "2024-10-28",
-     "url": "https://www.imperial.ac.uk/news/257593/no-incentive-older-birds-make-f/"
+     "claim": "Published version: Journal of Labor Economics 2020, 38(1), 95-142, secondborn boys 20%-40% more likely to be disciplined in school and enter the criminal justice system than firstborn male siblings, data from Denmark and Florida.",
+     "date": "2020",
+     "url": "https://ideas.repec.org/p/nbr/nberwo/23038.html"
     },
     {
-     "claim": "Phys.org summary of the same Philosophical Transactions B study, DOI 10.1098/rstb.2022.0458",
-     "date": "2024-10-28",
-     "url": "https://phys.org/news/2024-10-incentive-older-birds-friends.html"
+     "claim": "Mental Floss summary 19 Jul 2017: younger boys 20 to 40 percent more likely to be disciplined or get in trouble with the law; researchers did not find the same trend among second-born girls; birth registries in Denmark and Florida linked to school, criminal and medical records.",
+     "date": "2017-07-19",
+     "url": "https://www.mentalfloss.com/culture/5-takeaways-study-found-second-born-boys-get-more-trouble"
     }
    ],
    "photo": {
-    "credit": "Gzen92, Wikimedia Commons (own work, 25 March 2022, Colmar, France)",
-    "description": "Sharp close-up profile of a male house sparrow (Passer domesticus), the studied species, eye and beak clearly visible, no watermark or text. Visually verified.",
-    "dimensions": "3800x2800",
-    "url": "https://commons.wikimedia.org/wiki/File:Moineau_domestique_m%C3%A2le_(Passer_domesticus)_(14).jpg"
+    "credit": "Pexels photo 4089656",
+    "description": "Portrait photo, 1600x2400, two young brothers outdoors, younger boy hugging older brother from behind, both faces clearly visible, no watermark, no prison bars.",
+    "url": "https://images.pexels.com/photos/4089656/pexels-photo-4089656.jpeg?auto=compress&cs=tinysrgb&w=1600"
    }
   },
   "file": "post-04.png",
-  "md5": "f414370c2f2e69f06c1cfa2c08464749",
-  "bytes": 1906065
+  "md5": "e2ffd8e9d79bf0ab2b5d8f1e01b8f844",
+  "bytes": 999956
  },
  {
-  "id": "S-158",
-  "uploaded": "21 Dec 2026, 7:51 am PKT",
-  "headline": "EXPERTS SAY DECORATING EARLY FOR CHRISTMAS CAN MAKE YOU HAPPIER",
-  "caption": "Experts say putting your Christmas decorations up early can lift your mood, because the lights and ornaments bring back the magic and excitement of childhood.\nIt is expert opinion rather than a proven study, but for many people the nostalgia alone is reason enough to start early.\nHow early do you put your decorations up?",
-  "title": "Decorating Early for Christmas Can Make You Happier, Experts Say #Christmas #Happiness #Psychology",
+  "id": "S-163",
+  "uploaded": "22 Dec 2026, 7:48 am PKT",
+  "headline": "STUDY FOUND 91% OF WORRIES NEVER ACTUALLY CAME TRUE",
+  "caption": "Researchers had 29 people with generalized anxiety write down their worries and track what really happened.\nIn the end, 91.4% of those feared outcomes never came true, and the famous 85% version was actually about things turning out better than expected.\nHow much of your own worrying has ever actually come true?",
+  "title": "91% Of Worries Never Came True #Psychology #Anxiety #Mindset",
   "research": {
-   "verdict": "NOT a study: expert opinion only. The 'happier' claim traces to November 2017 comments by psychoanalyst Steve McKeown (and psychotherapist Amy Morin) to UNILAD, saying early decorations extend childhood excitement and nostalgia; neither ran a study and no controlled study has shown early decorating makes people happier. The real study often attached to it, Werner, Peterson-Lewis and Brown in the Journal of Environmental Psychology (December 1989), only found that strangers rated decorated homes as belonging to friendlier, more sociable neighbours (58 undergraduate raters); it measured neither happiness nor timing. Headline corrected from 'STUDY SAYS' to 'EXPERTS SAY'.",
+   "verdict": "Misquoted as stated, but a stronger peer-reviewed version exists. The famous 85% figure traces to Borkovec, Hazlett-Stevens and Diaz (1999), who informally reported 17 clients in treatment rating 85% of worries as turning out 'better than expected' (not 'never happened'), and coping better than expected 79% of the time when they did not; it was not peer-reviewed and no Cornell study backs the viral wording. LaFreniere and Newman (Behavior Therapy, 2020) properly tracked 29 undergraduates with generalized anxiety disorder and found 91.4% of their worry predictions did not come true. Headline corrected to the verified 91% figure; caption notes the small, anxiety-specific sample.",
    "sources": [
     {
-     "claim": "Psychoanalyst Steve McKeown told UNILAD people who decorate early may be happier because decorations are an anchor to childhood magical emotions and putting them up early extends the excitement; Amy Morin linked it to nostalgia. Expert opinion, not a study.",
-     "date": "2017-11",
-     "url": "https://www.mentalfloss.com/holidays/christmas/yes-you-can-put-your-christmas-decorations-now-and-should-according-new-study"
+     "claim": "LaFreniere and Newman, Behavior Therapy 2020: 91.4% of worry predictions did not come true among 29 people with generalized anxiety disorder; most common per-person rate was 100%",
+     "date": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/"
     },
     {
-     "claim": "Healthline reports McKeown's UNILAD comments and separately notes the Journal of Environmental Psychology study found decorated homes signal friendliness to neighbours.",
-     "date": "2017",
-     "url": "https://www.healthline.com/health-news/is-christmas-music-bad-for-mental-health"
+     "claim": "Same paper on the 85% origin: Borkovec, Hazlett-Stevens and Diaz (1999) reported 17 clients rated 85% of worries as 'better than expected', coped better than expected 79% of the time otherwise; not peer-reviewed, few method details",
+     "date": "1999 (reported in 2020 paper)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/"
     },
     {
-     "claim": "Werner, Peterson-Lewis and Brown (1989), Journal of Environmental Psychology 9(4), 279-296: 58 naive raters attributed greater sociability to residents of Christmas-decorated homes; no happiness or timing measured.",
-     "date": "1989-12",
-     "url": "https://psycnet.apa.org/record/1990-17075-001"
-    },
-    {
-     "claim": "Fact-check summary: no study has ever shown putting decorations up early makes you happier; claim traces to 2017 McKeown comments, and the 1989 paper never asked about happiness.",
+     "claim": "Fact-check summary: 85% 'never happen' is a misreading of 'better than expected' from 17 people in treatment, credited variously to Cornell or Cincinnati in self-help circulation",
      "date": "2026",
-     "url": "https://somethingnavy.com/early-christmas-decorations/"
+     "url": "https://thedigitalhope.com/mental-health/worry-vs-rumination-statistics/"
     }
    ],
    "photo": {
-    "credit": "Pexels photo 5859871 (free to use, Pexels licence)",
-    "description": "Woman in a cream turtleneck decorating a flocked Christmas tree with white and gold baubles in a bright sunlit room, face clear in profile, no watermark or text. Visually verified.",
-    "dimensions": "1600x2400",
-    "url": "https://images.pexels.com/photos/5859871/pexels-photo-5859871.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    "credit": "Pexels photo 6874431",
+    "description": "Close-up portrait of a worried older woman resting her chin on clasped hands, wide anxious eyes looking at camera, 1200x1800, no watermark",
+    "url": "https://images.pexels.com/photos/6874431/pexels-photo-6874431.jpeg?auto=compress&cs=tinysrgb&w=1200&loading=lazy"
    }
   },
   "file": "post-05.png",
-  "md5": "a027cd5214cb91c73f071dcaaa4b4b81",
-  "bytes": 1194713
+  "md5": "7d7cf007498e151c9f75699f58c81cc2",
+  "bytes": 1050131
  }
 ]
