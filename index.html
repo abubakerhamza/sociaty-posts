@@ -6,165 +6,35 @@
 <title>Sociaty Posts</title>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#ffffff;color:#2b2326;font-family:Georgia,'Times New Roman',serif;padding:16px 12px 40px}
-.wrap{max-width:760px;margin:0 auto}
-header{text-align:center;padding:18px 0 8px}
-h1{color:#d6336c;font-size:30px;letter-spacing:2px;font-weight:bold}
-.pill{display:inline-block;margin-top:12px;background:#fdf0f5;border:1px solid #d6336c;color:#b02a57;border-radius:999px;padding:5px 16px;font-size:14px}
-.card{background:#ffffff;border:1px solid #f0c3d6;border-radius:14px;padding:14px;margin:16px 0;box-shadow:0 2px 10px rgba(214,51,108,.10)}
-.pid{color:#d6336c;font-size:13px;letter-spacing:2px;margin-bottom:8px}
-.upbadge{display:inline-block;background:#fdf0f5;border:1px solid #d6336c;color:#a4133c;font-size:13px;font-weight:600;border-radius:7px;padding:3px 10px;margin-left:8px;letter-spacing:0}
-.headline{font-size:17px;line-height:1.45;margin:10px 0 6px;color:#241a1e}
-.fbtitle{color:#7d5a68;font-size:14px;line-height:1.5;margin:6px 0}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-button,.dlbtn{background:#ffffff;color:#4a3038;border:1px solid #e3a9c0;border-radius:8px;padding:9px 13px;font-size:14px;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}
-button:active,.dlbtn:active{opacity:.75}
-.dlbtn{background:#d6336c;border-color:#d6336c;color:#ffffff;font-weight:600}
-button.armed{background:#b02a37;color:#fff;border-color:#b02a37}
-.caption{display:none;background:#fff7fa;border:1px solid #f0c3d6;border-radius:8px;padding:12px;margin-top:10px;white-space:pre-wrap;font-size:15px;line-height:1.6;color:#33262b}
-.caption.open{display:block}
-.donebadge{color:#2e7d32;font-size:13px;margin-left:8px}
-h2.sec{color:#d6336c;font-size:20px;margin:26px 0 4px;letter-spacing:1px}
-footer{text-align:center;color:#a5828f;font-size:14px;margin-top:34px}
-#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#d6336c;color:#fff;padding:10px 20px;border-radius:999px;font-size:15px;display:none;z-index:9}
-.brand{display:flex;align-items:center;justify-content:center;gap:20px;padding:28px 18px 16px;background:radial-gradient(ellipse 92% 125% at 50% 38%,rgba(253,240,245,.95),rgba(253,240,245,0) 72%);border-radius:26px}
-.babywrap{flex:none;width:136px;height:136px;border-radius:50%;padding:4px;background:linear-gradient(135deg,#d6336c 0%,#ff8fab 46%,#eec27a 100%);box-shadow:0 8px 26px rgba(214,51,108,.30),0 0 0 5px #ffffff,0 0 40px rgba(238,194,122,.45);display:flex;align-items:center;justify-content:center}
-.babywrap .babyimg{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2px solid #ffffff;display:block}
-.brandtext{text-align:center}
-.brandname{font-family:'Great Vibes','Segoe Script',cursive;font-size:56px;line-height:1.15;letter-spacing:1px;font-weight:400;color:#d6336c;background:linear-gradient(100deg,#e75480 0%,#d6336c 45%,#a4133c 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 5px rgba(214,51,108,.22))}
-.brandrule{position:relative;height:14px;width:76%;margin:8px auto 0}
-.brandrule::before{content:'';position:absolute;left:0;right:0;top:50%;height:1px;transform:translateY(-50%);background:linear-gradient(90deg,transparent,#e75480 30%,#eec27a 50%,#e75480 70%,transparent)}
-.brandrule::after{content:'';position:absolute;left:50%;top:50%;width:8px;height:8px;transform:translate(-50%,-50%) rotate(45deg);background:linear-gradient(135deg,#d6336c,#eec27a);box-shadow:0 0 0 3px #ffffff,0 1px 5px rgba(214,51,108,.35);border-radius:1px}
-.premium{text-align:right;font-size:15px;font-family:'Playfair Display',Georgia,serif;font-weight:bold;padding-top:8px;animation:blinkcol 2.6s linear infinite}
-@keyframes blinkcol{0%{color:#d6336c;opacity:1}25%{color:#ff5c8a;opacity:1}50%{color:#e75480;opacity:.45}75%{color:#a4133c;opacity:1}100%{color:#d6336c;opacity:1}}
-#crawlbaby{position:fixed;left:0;bottom:6px;width:76px;height:76px;z-index:50;pointer-events:none;will-change:transform}
-#crawlbaby .crawlring{width:100%;height:100%;border-radius:50%;padding:3px;background:linear-gradient(135deg,#d6336c 0%,#ff8fab 46%,#eec27a 100%);box-shadow:0 4px 14px rgba(214,51,108,.30),0 0 0 3px #ffffff,0 0 18px rgba(238,194,122,.40);display:flex;align-items:center;justify-content:center;animation:crawlbob 1.15s ease-in-out infinite}
-#crawlbaby img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2px solid #ffffff;display:block}
-@keyframes crawlbob{0%{transform:rotate(-3.5deg) translateY(0)}25%{transform:rotate(0deg) translateY(-3px)}50%{transform:rotate(3.5deg) translateY(0)}75%{transform:rotate(0deg) translateY(-3px)}100%{transform:rotate(-3.5deg) translateY(0)}}
-@media (prefers-reduced-motion:reduce){#crawlbaby .crawlring{animation:none}}
-@media (max-width:480px){
-body{padding:10px 8px 32px}
-.brand{gap:12px;padding:20px 8px 10px}
-.babywrap{width:92px;height:92px;padding:3px}
-.brandname{font-size:35px;letter-spacing:.5px}
-.brandrule{margin-top:5px}
-.premium{font-size:13px}
-#crawlbaby{width:64px;height:64px}
-h1{font-size:24px}
-.headline{font-size:16px}
-.card{padding:12px;margin:12px 0}
-button,.dlbtn{padding:12px 14px;font-size:15px;min-height:44px}
-.btns{gap:7px}
-}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #ffffff; color: #2b2326; font-family: Georgia, 'Times New Roman', serif; padding: 16px 12px 40px; text-align: center; }
+.wrap { max-width: 760px; margin: 0 auto; }
+.brand { display: flex; align-items: center; justify-content: center; gap: 20px; padding: 28px 18px 16px; }
+.babywrap { flex: none; width: 136px; height: 136px; border-radius: 50%; padding: 4px; background: linear-gradient(135deg, #d6336c 0%, #ff8fab 46%, #eec27a 100%); }
+.babyimg { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; border: 2px solid #ffffff; display: block; }
+.brandname { font-family: 'Great Vibes', 'Segoe Script', cursive; font-size: 56px; line-height: 1.15; color: #d6336c; }
+.premium { text-align: right; font-size: 15px; font-family: 'Playfair Display', Georgia, serif; font-weight: bold; color: #b02a57; }
+header { padding: 18px 0 8px; }
+h1 { color: #d6336c; font-size: 30px; letter-spacing: 2px; }
+.pill { display: inline-block; margin-top: 12px; background: #fdf0f5; border: 1px solid #d6336c; color: #b02a57; border-radius: 999px; padding: 5px 16px; font-size: 14px; }
+.empty { border: 1px dashed #f0c3d6; border-radius: 14px; padding: 34px 16px; margin: 16px 0; color: #7d5a68; }
+footer { color: #a5828f; font-size: 14px; margin-top: 34px; }
+@media (max-width: 480px) { .babywrap { width: 92px; height: 92px; } .brandname { font-size: 35px; } h1 { font-size: 24px; } }
 </style>
 </head>
 <body>
 <div class="wrap">
-<div class="brand"><span class="babywrap"><img class="babyimg" src="baby.png" alt="Cute baby mascot"></span><div class="brandtext"><div class="brandname">Muhammad Abubaker Hamza</div><div class="brandrule"></div></div></div>
+<div class="brand"><span class="babywrap"><img class="babyimg" src="baby.png" alt="Cute baby mascot"></span><div class="brandname">Sociaty Posts</div></div>
 <div class="premium">Premium user of this website Mahroop khan</div>
-<div style="text-align:right;font-size:13px;color:#8a5a6b;padding-top:4px">These posts are only uploaded on the Success People in the World and Echoes Of Europe Facebook pages</div>
 <header>
 <h1>Sociaty Posts</h1>
-<div><span class="pill" id="progress"></span></div>
+<div><span class="pill" id="progress">0 of 0 posted</span></div>
 </header>
-<div id="list"></div>
-<div id="donewrap" style="display:none"><h2 class="sec">Completed</h2><div id="donelist"></div></div>
+<div id="list"><div class="empty">No posts in this batch yet.</div></div>
 <footer>Powered by Muhammad Abubaker Hamza</footer>
 </div>
-<div id="crawlbaby" aria-hidden="true"><span class="crawlring"><img src="baby.png" alt=""></span></div>
-<div id="toast"></div>
 <script>
-const POSTS = [{"id": "S-214", "uploaded": "2 Jan 2027, 7:47 am PKT", "headline": "JK ROWLING TOLD HER FAMILY THIS TIME WE DID IT RIGHT", "caption": "JK Rowling watched the first two episodes of the new Harry Potter series with her family on Christmas Day, after already seeing the series herself.\nBefore they pressed play, she told them, this time, we did it right. Her family then gave it four scores of 10 out of 10 and one 12 out of 10.\nDo you think the new series can beat the films, or will the originals always win?\nSource: Malay Mail and AFP report, 30 Dec 2026", "title": "JK Rowling This Time We Did It Right #HarryPotter #JKRowling #HBO", "research": {"verdict": "VERIFIED - Rowling Christmas Day X post, family 4x10/10 and one 12/10, quote this time we did it right. Sociaty post 2 Jan 2027 4:15 AM, 164/51/4.", "sources": [{"claim": "Malay Mail Rowling quote and 46.8M viewers", "date": "2026-12-30", "url": "https://www.malaymail.com/amp/news/showbiz/2026/12/30/accio-viewers-hbos-harry-potter-smashes-streaming-records-with-468-million-viewers/248907"}, {"claim": "Shillong Times Rowling praises series family scores", "date": "2026-12-29", "url": "https://theshillongtimes.com/2026/12/29/author-j-k-rowling-praises-hbos-harry-potter-series/"}], "photo": {"credit": "Wikimedia Commons J K Rowling 2010", "description": "JK Rowling seated portrait, face clear eyes open", "url": "https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg"}}, "file": "post-01.png"}, {"id": "S-215", "uploaded": "2 Jan 2027, 7:47 am PKT", "headline": "SNAPE WAS ONLY 31 WHEN HARRY ARRIVED AT HOGWARTS", "caption": "Severus Snape feels like an old, bitter teacher in the first Harry Potter story, but he was surprisingly young. He was born on 9 January 1960, so when Harry started at Hogwarts in September 1991, Snape was only 31.\nHe turned 32 that January, during Harry first school year. Alan Rickman was 55 when the first film premiered, which is why film Snape looks much older.\nDid you imagine Snape as a young teacher, or always as an older man?\nSource: Harry Potter Lexicon and Severus Snape biography dates", "title": "Snape Was Only 31 At Hogwarts #HarryPotter #Snape #Hogwarts", "research": {"verdict": "VERIFIED WITH CORRECTION - Sociaty said 32, Snape born 9 Jan 1960 was 31 in Sept 1991 and turned 32 in Jan 1992, headline corrected to 31. Photo is Paapa Essiedu, new Snape actor. Sociaty seen 2 Jan 2027.", "sources": [{"claim": "Lexicon Snape born 1960 ages", "date": "2006-08-20", "url": "https://www.hp-lexicon.org/2006/08/20/ages-snape-marauders/"}, {"claim": "Snape born 9 Jan 1960 died 2 May 1998 age 38", "date": "2027-01-01", "url": "https://en.wikipedia.org/wiki/Severus_Snape"}], "photo": {"credit": "Wikimedia Commons Paapa Essiedu 2016", "description": "Paapa Essiedu smiling portrait, face clear", "url": "https://commons.wikimedia.org/wiki/File:Paapa_Essiedu_(2016).jpg"}}, "file": "post-02.png"}, {"id": "S-216", "uploaded": "2 Jan 2027, 7:47 am PKT", "headline": "NEW HARRY POTTER KIDS ARE GROWING UP FAST, HARRY IS ALREADY 14", "caption": "The new Harry Potter trio are in a race against time. Dominic McLaughlin plays Harry at 11 in the story, but he is already 14 in real life, while Arabella Stanton and Alastair Stout are both about 12.\nSeason two is already filming, and reports say a growth spurt even forced one reshoot scene to be scrapped because the change would be noticed.\nCan a seven season series keep up before the kids outgrow Hogwarts?\nSource: The Times trio interview and LADbible, 30 Dec 2026. Castle photo is illustrative.", "title": "New Harry Potter Kids Growing Up Fast #HarryPotter #Hogwarts #HBO", "research": {"verdict": "VERIFIED - Times Dominic 14, Alastair 12, Arabella 12, LADbible season two growth spurt reshoot scrapped. Sociaty seen 2 Jan 2027, kids growing up fast.", "sources": [{"claim": "Times Dominic 14 Alastair 12 Arabella 12", "date": "2026-12-21", "url": "https://www.thetimes.com/culture/tv-radio/article/the-new-harry-hermione-and-ron-in-their-own-words-p2v9kr7sm"}, {"claim": "LADbible season two ages growth spurt", "date": "2026-12-30", "url": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-cast-age-season-two-997675-20261230"}], "photo": {"credit": "Wikimedia Commons Edinburgh Castle Dec 2023", "description": "Edinburgh Castle full clear illustrative castle photo", "url": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_dec.23_(2).jpg"}}, "file": "post-03.png"}, {"id": "S-217", "uploaded": "2 Jan 2027, 7:47 am PKT", "headline": "THE DAYS ARE NOW GETTING LONGER AND LIGHTER AGAIN", "caption": "Good news for anyone tired of dark winter evenings. In the northern hemisphere, the shortest day was the winter solstice on 21 December 2026, and every day since then has been a little longer.\nThe gain starts at only seconds a day, then speeds up through January. Evenings brighten first, while mornings stay dark a little longer.\nHave you noticed the evenings getting lighter where you live?\nSource: SunsetTimes and SunCast winter solstice guides, Dec 2026", "title": "Days Are Getting Longer And Lighter #Winter #Sunset #Daylight", "research": {"verdict": "VERIFIED - solstice 21 Dec 2026 20:50 UTC, days longer from 22 Dec, seconds then minutes. Sociaty seen 2 Jan 2027, dog photo post.", "sources": [{"claim": "SunsetTimes days longer from 22 Dec 2026", "date": "2026-12-28", "url": "https://sunsettimes.net/guides/when-do-days-start-getting-longer/"}, {"claim": "SunCast evenings first mornings darker into Jan", "date": "2026-12-10", "url": "https://suncastapp.com/blog/days-getting-longer-after-winter-solstice"}], "photo": {"credit": "Pexels 1805164", "description": "Dog by bright window, eyes open clear face", "url": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg?auto=compress&cs=tinysrgb&w=1600"}}, "file": "post-04.png"}, {"id": "S-218", "uploaded": "2 Jan 2027, 7:47 am PKT", "headline": "JANUARY 1 DOES NOT COUNT FOR NEW YEAR RESOLUTIONS, RIGHT?", "caption": "Be honest. January 1 is for leftovers, late mornings and recovering from New Year night, not for suddenly becoming a new person before breakfast.\nThe real test starts when normal life returns and the gym, the diet and the early alarm stop feeling like a holiday promise.\nSo tell us, did your resolution start on January 1, or are you starting properly from Monday?\nSource: Sociaty opinion post seen 2 Jan 2027, no study claimed", "title": "January 1 Does Not Count For Resolutions #NewYear #Resolutions #Gym", "research": {"verdict": "OPINION post, no factual claim or study. Sociaty seen 2 Jan 2027, January 1 resolutions headline.", "sources": [{"claim": "Sociaty Facebook page recent posts", "date": "2027-01-02", "url": "https://facebook.com/sociatycom"}], "photo": {"credit": "Pexels 841130", "description": "Person lifting barbell in gym, object clear", "url": "https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg?auto=compress&cs=tinysrgb&w=1600"}}, "file": "post-05.png"}];
-const KEY = 'sociaty-posts-site-v2';
-const OLDKEY = 'sociaty-posts-site-v1';
-let state = {done:{}, counts:{}, deleted:{}};
-try{ const s = localStorage.getItem(KEY); if(s){ state = Object.assign(state, JSON.parse(s)); } }catch(e){}
-if(!state.done) state.done = {};
-if(!state.counts) state.counts = {};
-if(!state.deleted) state.deleted = {};
-try{
-  if(!localStorage.getItem(KEY)){
-    const old = localStorage.getItem(OLDKEY);
-    if(old){ const o = JSON.parse(old); if(o.done) state.done = o.done; if(o.counts) state.counts = o.counts; }
-  }
-}catch(e){}
-function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
-function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.style.display='block'; setTimeout(()=>{t.style.display='none';},1600); }
-function copyText(text, btn, doneLabel){
-  function ok(){ if(btn){ const o=btn.getAttribute('data-label')||btn.textContent; btn.textContent=doneLabel; setTimeout(()=>{btn.textContent=o;},1500);} toast('Copied'); }
-  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(ok).catch(()=>{ fallback(); }); } else { fallback(); }
-  function fallback(){ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); ok(); }catch(e){ toast('Copy failed'); } document.body.removeChild(ta); }
-}
-function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
-function render(){
-  const list=document.getElementById('list'), dl=document.getElementById('donelist');
-  list.innerHTML=''; dl.innerHTML='';
-  let doneCount=0, total=0;
-  POSTS.forEach(p=>{
-    if(state.deleted[p.id]) return;
-    total++;
-    const isDone = !!state.done[p.id];
-    if(isDone) doneCount++;
-    const card=document.createElement('div'); card.className='card';
-    const cnt = state.counts[p.id]||0;
-    card.innerHTML =
-      '<div class="pid">'+p.id+(p.uploaded?'<span class="upbadge">Uploaded: '+p.uploaded+'</span>':'')+(isDone?'<span class="donebadge">Completed</span>':'')+'</div>'+
-      '<div class="headline">'+esc(p.headline)+'</div>'+
-      '<div class="fbtitle">'+esc(p.title)+'</div>'+
-      '<div class="btns">'+
-      '<a class="dlbtn" href="'+p.file+'" download="'+p.file+'">Download Photo</a>'+
-      '<button data-a="ct">Copy Title</button>'+
-      '<button data-a="cc">Copy Caption'+(cnt?' ('+cnt+')':'')+'</button>'+
-      '<button data-a="sc">Show Caption</button>'+
-      (isDone?'<button data-a="undo">Undo</button>':'<button data-a="done">Complete</button>')+
-      '<button data-a="del">Delete</button>'+
-      '</div>'+
-      '<div class="caption">'+esc(p.caption)+'</div>';
-    card.querySelectorAll('button').forEach(b=>{
-      b.setAttribute('data-label', b.textContent);
-      b.addEventListener('click', ()=>{
-        const a=b.getAttribute('data-a');
-        if(a==='ct'){ copyText(p.title, b, 'Title Copied'); }
-        if(a==='cc'){ state.counts[p.id]=(state.counts[p.id]||0)+1; save(); copyText(p.caption, b, 'Caption Copied'); render(); }
-        if(a==='sc'){ const c=card.querySelector('.caption'); c.classList.toggle('open'); b.textContent=c.classList.contains('open')?'Hide Caption':'Show Caption'; }
-        if(a==='done'){
-          if(b.classList.contains('armed')){ state.done[p.id]=1; save(); render(); }
-          else { b.classList.add('armed'); b.textContent='Confirm Complete'; setTimeout(()=>{ if(document.body.contains(b)){ b.classList.remove('armed'); b.textContent='Complete'; } },2600); }
-        }
-        if(a==='undo'){ delete state.done[p.id]; save(); render(); }
-        if(a==='del'){
-          if(b.classList.contains('armed')){ state.deleted[p.id]=1; delete state.done[p.id]; save(); render(); toast('Post deleted'); }
-          else { b.classList.add('armed'); b.textContent='Confirm Delete'; setTimeout(()=>{ if(document.body.contains(b)){ b.classList.remove('armed'); b.textContent='Delete'; } },2600); }
-        }
-      });
-    });
-    (isDone?dl:list).appendChild(card);
-  });
-  document.getElementById('donewrap').style.display = doneCount? 'block':'none';
-  document.getElementById('progress').textContent = doneCount+' of '+total+' posted';
-}
-render();
-</script>
-<script>
-(function(){
-  var el=document.getElementById('crawlbaby');
-  if(!el) return;
-  var ticking=false;
-  function place(){
-    ticking=false;
-    var doc=document.documentElement;
-    var max=doc.scrollHeight-window.innerHeight;
-    var p=max>0?(window.scrollY/max):0;
-    if(p<0)p=0; if(p>1)p=1;
-    var x=p*(window.innerWidth-el.offsetWidth);
-    el.style.transform='translate3d('+x+'px,0,0)';
-  }
-  function onScroll(){ if(!ticking){ ticking=true; requestAnimationFrame(place); } }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  window.addEventListener('resize', onScroll);
-  place();
-})();
+const POSTS = [];
 </script>
 </body>
 </html>
